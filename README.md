@@ -2,6 +2,8 @@
 
 Projet Nuxt realise pour le TD "Premier projet Nuxt".
 
+Réalisé par Nathan OUDER.
+
 ## Lancer le projet
 
 ```bash
