@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+  <title id="title">Logo public</title>
+  <desc id="desc">Logo place dans le dossier public</desc>
+  <rect x="5" y="5" width="110" height="110" rx="16" fill="#f97316"/>
+  <circle cx="60" cy="60" r="27" fill="#ffffff"/>
+</svg>

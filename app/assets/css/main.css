@@ -1,0 +1,67 @@
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #f9fafb;
+  color: #111827;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0 auto;
+  width: clamp(80%, 90ch, 90%);
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.card code {
+  background: #f3f4f6;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  padding: 0.15rem 0.35rem;
+}
+
+.logos-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  margin-top: 1rem;
+}
+
+.logos-grid figure {
+  margin: 0;
+}
+
+.logos-grid img {
+  display: block;
+  margin: 0.5rem 0;
+}
+
+.post-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.post-nav a {
+  color: #1d4ed8;
+  text-decoration: none;
+}
+
+.post-nav a:hover {
+  text-decoration: underline;
+}
